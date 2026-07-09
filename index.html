@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>共通テスト模試 02　By Shojinottenglsh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-in { animation: fadeIn 0.4s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    
+    .handwriting { font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif; }
+    .slide-box { border: 2px solid #94a3b8; border-radius: 8px; padding: 16px; background: white; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    .slide-title { font-weight: bold; text-align: center; margin-bottom: 12px; font-size: 1.1rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; color: #1e293b;}
+    .passage-text { font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.25rem; text-indent: 1rem; color: #334155; }
+    
+    input[type="radio"]:checked + span.radio-mark { background-color: #e0f2fe; border-color: #3b82f6; }
+  </style>
+</head>
+<body class="bg-slate-50 font-serif text-slate-800 min-h-screen flex flex-col">
+  
+  <header class="bg-slate-900 shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4">
+      <h1 class="text-2xl font-bold tracking-widest text-white mb-4">共通テスト模試 02　By Shojinottenglsh</h1>
+      <nav class="flex overflow-x-auto whitespace-nowrap gap-2 pb-1 scrollbar-hide font-sans">
+        <button id="nav1" onclick="switchTab(1)" class="px-5 py-2.5 rounded-t-lg bg-blue-600 text-white font-bold transition-all shadow-sm">第1問</button>
+        <button id="nav2" onclick="switchTab(2)" class="px-5 py-2.5 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第2問</button>
+        <button id="nav3" onclick="switchTab(3)" class="px-5 py-2.5 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第3問</button>
+        <button id="nav4" onclick="switchTab(4)" class="px-5 py-2.5 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第4問</button>
+        <button id="nav5" onclick="switchTab(5)" class="px-5 py-2.5 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第5問</button>
+        <button id="nav6" onclick="switchTab(6)" class="px-5 py-2.5 rounded-t-lg bg-slate-700 text-slate-300 hover:bg-slate-600 font-bold transition-all">第6問</button>
+        <button id="nav7" onclick="switchTab(7)" class="px-5 py-2.5 rounded-t-lg bg-emerald-700 text-emerald-100 hover:bg-emerald-600 font-bold transition-all ml-2 border-l border-slate-600">総合結果</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto w-full p-4 md:p-6 fade-in">
+    
+    <section id="tab1" class="tab-content block">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第1問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 10)</span>
+          </div>
+          <p class="mb-6 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are an international student in the UK. You find this notice on the university bulletin board.</p>
+          
+          <div class="border-4 border-double border-emerald-600 p-6 rounded-xl bg-emerald-50 relative overflow-hidden">
+            <h3 class="text-3xl font-black mb-3 text-center text-emerald-900 mt-2">Campus Language Exchange</h3>
+            <p class="text-center text-lg mb-6 font-bold text-emerald-700">Make friends, learn languages, and enjoy diverse cultures!</p>
+            
+            <div class="bg-white p-4 rounded-lg shadow-sm border border-emerald-200 mb-6 font-sans">
+              <p class="mb-2"><span class="font-bold text-slate-700">Date:</span> Every Wednesday</p>
+              <p class="mb-2"><span class="font-bold text-slate-700">Time:</span> 5:00 PM - 7:00 PM</p>
+              <p class="mb-2"><span class="font-bold text-slate-700">Location:</span> Student Union Building, Room 204</p>
+              <p><span class="font-bold text-slate-700">Fee:</span> Free! (Coffee and tea provided)</p>
+            </div>
+
+            <p class="font-bold text-emerald-900 mb-2">How it works:</p>
+            <ul class="list-disc pl-5 space-y-2 mb-6 font-sans text-sm text-slate-800">
+              <li>Spend the first hour speaking in English.</li>
+              <li>Spend the second hour speaking in a target language of your choice (Spanish, Japanese, French, or Mandarin).</li>
+              <li>No pre-registration is required. Just drop by!</li>
+              <li><span class="font-bold text-red-600">Note:</span> If you wish to practice a language not listed above, please email the coordinator at least two days in advance so we can try to find a native speaker for you.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q1-1">
+            <p class="font-bold mb-4 text-lg">問1 If you want to practice speaking German at the event, what should you do?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Bring your own coffee and tea to the room.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Register on the website before Wednesday.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Arrive at the Student Union Building by 4:00 PM.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Contact the organizer prior to the event day.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q1-2">
+            <p class="font-bold mb-4 text-lg">問2 Which of the following is true about the Campus Language Exchange?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Participants must pay a small fee for the drinks.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② The first half of the session is dedicated to English conversation.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ The event is held twice a week on the campus.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q1-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ You can only speak Mandarin during the entire two hours.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(1)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab2" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第2問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 15)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are considering downloading a new study-timer app called "FocusPro". You read the app description and some user reviews.</p>
+          
+          <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-5 mb-6 font-sans">
+            <h3 class="text-2xl font-bold text-indigo-900 mb-2">FocusPro App</h3>
+            <p class="text-sm text-slate-700 mb-3">Boost your productivity with our scientifically proven timer!</p>
+            <ul class="text-sm space-y-1 text-slate-800 mb-4 pl-4 list-disc">
+              <li><strong>Basic Version (Free):</strong> Includes a standard 25-minute work / 5-minute break timer. Track your daily study hours.</li>
+              <li><strong>Pro Version ($4.99/month):</strong> Customize timer lengths. Block distracting apps (like social media) while the timer is running. Access detailed weekly study analytics.</li>
+            </ul>
+          </div>
+
+          <h4 class="font-bold text-lg mb-3 border-b pb-1">User Reviews</h4>
+          <div class="space-y-4 font-sans text-sm">
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-bold text-slate-800 text-base">Alex123</span>
+                <span class="text-yellow-500">★★★★☆</span>
+              </div>
+              <p class="text-slate-700">I use the Free version. The 25-minute timer is perfect for me, so I don't need to customize it. Keeping track of my daily hours really motivates me. My only issue is that ads pop up every time a break finishes, which is quite annoying.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-bold text-slate-800 text-base">StudyQueen_B</span>
+                <span class="text-yellow-500">★★★★★</span>
+              </div>
+              <p class="text-slate-700">I upgraded to the Pro version last month. Being able to block my social media apps has changed my life! I used to waste so much time scrolling. The weekly analytics show me exactly when I am most productive. It's definitely worth the monthly fee.</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg border shadow-sm">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-bold text-slate-800 text-base">Chris_T</span>
+                <span class="text-yellow-500">★★☆☆☆</span>
+              </div>
+              <p class="text-slate-700">I bought the Pro version because I wanted to set a 50-minute work timer. That part works fine. However, the app-blocking feature has a bug; it occasionally blocks my dictionary app, which I need for studying! Also, paying nearly $5 every month is a bit too expensive for a student.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-1">
+            <p class="font-bold mb-4 text-lg">問1 According to the app description, what is a feature EXCLUSIVE to the Pro Version?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Recording the total amount of study time per day.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Using the standard 25-minute timer function.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Preventing access to certain applications on the phone.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Removing all the advertisements from the screen.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-2">
+            <p class="font-bold mb-4 text-lg">問2 Based on the reviews, which statement is true?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① Alex123 plans to upgrade to the Pro version to change the timer length.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② StudyQueen_B feels that the Pro version's price is reasonable for its benefits.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Chris_T is fully satisfied with how the app-blocking feature works.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Both Alex123 and Chris_T complain about the high cost of the app.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q2-3">
+            <p class="font-bold mb-4 text-lg">問3 What is a common point between StudyQueen_B and Chris_T?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① They both changed the default length of their study timers.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② They both experienced technical bugs while using the app.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ They are both currently paying users of the application.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q2-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ They both find the weekly study analytics confusing to read.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(2)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab3" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第3問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 15)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are reading a short story written by an exchange student about a rainy day.</p>
+          
+          <h3 class="text-2xl font-bold text-center mb-4 mt-2">The Yellow Umbrella</h3>
+          <p class="passage-text">
+            It was a typical Tuesday afternoon when the sky suddenly turned dark gray. I had just left the campus library and realized I had forgotten to check the weather forecast. Heavy rain began to pour down rapidly. I stood under the library's entrance roof, feeling annoyed and anxious because I had an important part-time job interview in thirty minutes across town.
+          </p>
+          <p class="passage-text">
+            Just as I was considering making a run for it and getting completely soaked, an older woman walking a small dog approached the entrance to take shelter. She noticed my troubled expression and the way I kept checking my watch. Without saying a word, she reached into her large tote bag and pulled out a bright yellow folding umbrella.
+          </p>
+          <p class="passage-text">
+            "Here, take this," she said with a warm smile, handing it to me. "I live just around the corner, so I can wait until the rain stops. But you look like you're in a hurry to be somewhere important." I was surprised by her sudden kindness. I thanked her profusely, took the yellow umbrella, and rushed to the bus stop. Thanks to her, I arrived at my interview on time and perfectly dry.
+          </p>
+          <p class="passage-text">
+            A week later, I went back to the same library at the same time, holding the yellow umbrella. I waited for over an hour, hoping to see the kind woman and return it. Unfortunately, she never appeared. I decided to keep the yellow umbrella in my backpack at all times. Now, whenever it rains unexpectedly, I look for someone who might need it, hoping to pass on the kindness I received that day.
+          </p>
+
+          <!-- 4コマ風イラスト -->
+          <div class="border p-4 rounded-xl bg-gray-50 mt-6 shadow-inner">
+            <svg viewBox="0 0 400 110" class="w-full h-auto font-sans">
+              <!-- A: 図書館で雨宿り (時計を見ている) -->
+              <rect x="0" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="12" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">A</text>
+              <path d="M10 30 L80 30" stroke="#cbd5e1" stroke-width="4"/> <!-- 屋根 -->
+              <path d="M35 70 L45 50 L55 70 M45 50 L45 40" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 人 -->
+              <circle cx="45" cy="35" r="5" fill="#fca5a5"/> <!-- 頭 -->
+              <path d="M55 55 L45 60" stroke="#1e293b" stroke-width="2"/> <!-- 腕 (時計を見る) -->
+              <circle cx="55" cy="55" r="3" fill="#fbbf24"/> <!-- 時計 -->
+              <!-- 雨 -->
+              <line x1="70" y1="40" x2="65" y2="50" stroke="#60a5fa" stroke-width="2"/><line x1="80" y1="60" x2="75" y2="70" stroke="#60a5fa" stroke-width="2"/>
+              
+              <!-- B: 黄色い傘を渡される -->
+              <rect x="100" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="112" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">B</text>
+              <path d="M125 70 L135 50 L145 70 M135 50 L135 40" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 若者 -->
+              <circle cx="135" cy="35" r="5" fill="#fca5a5"/>
+              <path d="M165 70 L155 50 L145 70 M155 50 L155 40" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 老婦人 -->
+              <circle cx="155" cy="35" r="5" fill="#e2e8f0"/>
+              <path d="M145 55 Q150 45 155 55" fill="#fde047" stroke="#fbbf24" stroke-width="1"/> <!-- 傘 -->
+              <path d="M150 55 L150 65" stroke="#1e293b" stroke-width="1"/> <!-- 傘の柄 -->
+              <circle cx="175" cy="70" r="3" fill="#94a3b8"/> <!-- 犬 -->
+              
+              <!-- C: 面接で握手 -->
+              <rect x="200" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="212" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">C</text>
+              <path d="M230 70 L230 40 M260 70 L260 40" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 2人 -->
+              <circle cx="230" cy="35" r="5" fill="#fca5a5"/> <circle cx="260" cy="35" r="5" fill="#fca5a5"/>
+              <path d="M230 50 L245 55 L260 50" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 握手 -->
+              <rect x="270" y="30" width="10" height="15" fill="#e2e8f0"/> <!-- ドア/窓風 -->
+              
+              <!-- D: 図書館前で待つ (傘を持っている) -->
+              <rect x="300" y="10" width="90" height="90" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" rx="4"/>
+              <text x="312" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#334155">D</text>
+              <path d="M310 30 L380 30" stroke="#cbd5e1" stroke-width="4"/> <!-- 屋根 -->
+              <path d="M345 70 L345 40" stroke="#1e293b" stroke-width="2" fill="none"/> <!-- 人 -->
+              <circle cx="345" cy="35" r="5" fill="#fca5a5"/>
+              <path d="M345 50 L330 60" stroke="#1e293b" stroke-width="2"/> <!-- 腕 -->
+              <path d="M320 60 Q325 50 330 60" fill="#fde047" stroke="#fbbf24" stroke-width="1"/> <!-- 閉じた傘っぽく -->
+              <line x1="325" y1="50" x2="325" y2="75" stroke="#1e293b" stroke-width="1"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-1">
+            <p class="font-bold mb-4 text-lg">問1 Choose the correct chronological order of the events (A-D) as they occurred in the story.</p>
+            <ul class="list-disc pl-5 mb-4 text-md font-sans text-slate-700 space-y-1">
+              <li>A. Checking the time anxiously under the roof.</li>
+              <li>B. Receiving a yellow umbrella from a woman.</li>
+              <li>C. Arriving at the job interview safely.</li>
+              <li>D. Waiting with the umbrella to return it.</li>
+            </ul>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① A → B → C → D</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② B → A → C → D</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ A → C → B → D</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ C → A → B → D</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-2">
+            <p class="font-bold mb-4 text-lg">問2 Why did the older woman offer her umbrella to the writer?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① She had an extra umbrella that she wanted to sell.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② She knew the writer was a student at the campus library.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ She lived nearby and realized the writer was in a rush.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ She wanted the writer to hold the umbrella for her dog.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q3-3">
+            <p class="font-bold mb-4 text-lg">問3 What did the writer decide to do with the umbrella at the end?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① Donate it to the campus library's lost and found.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② Return it to the older woman's house directly.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ Keep it as a lucky charm for future interviews.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q3-3" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ Carry it to help someone else caught in the rain.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(3)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab4" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第4問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 16)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are researching transportation trends for a school project and find this article.</p>
+          
+          <h3 class="text-2xl font-bold text-center mb-4 mt-2 text-slate-800">The Rise of Electric Vehicles (EVs) in Cityville</h3>
+          <p class="passage-text">
+            The automotive landscape in Cityville has undergone a dramatic transformation over the last five years. In an effort to reduce carbon emissions and combat climate change, the local government introduced several incentives in 2021 to encourage residents to purchase Electric Vehicles (EVs) instead of traditional gasoline cars.
+          </p>
+
+          <!-- グラフ領域 -->
+          <div class="my-8 space-y-6">
+            <!-- Graph 1: Bar Chart -->
+            <div class="bg-white p-4 rounded-xl border-2 border-slate-200 shadow-sm">
+              <svg viewBox="0 0 450 200" class="w-full h-auto font-sans">
+                <text x="225" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#1e293b">Figure 1: New Car Sales in Cityville (Thousands)</text>
+                
+                <!-- 軸 -->
+                <line x1="50" y1="160" x2="400" y2="160" stroke="#64748b" stroke-width="2"/>
+                <line x1="50" y1="160" x2="50" y2="40" stroke="#64748b" stroke-width="2"/>
+                
+                <!-- メモリ (0, 10, 20, 30, 40) -->
+                <text x="40" y="165" font-size="10" text-anchor="end" fill="#64748b">0</text>
+                <text x="40" y="135" font-size="10" text-anchor="end" fill="#64748b">10</text>
+                <text x="40" y="105" font-size="10" text-anchor="end" fill="#64748b">20</text>
+                <text x="40" y="75" font-size="10" text-anchor="end" fill="#64748b">30</text>
+                <text x="40" y="45" font-size="10" text-anchor="end" fill="#64748b">40</text>
+                
+                <!-- 補助線 -->
+                <line x1="50" y1="130" x2="400" y2="130" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="100" x2="400" y2="100" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="70" x2="400" y2="70" stroke="#e2e8f0" stroke-dasharray="3"/>
+                <line x1="50" y1="40" x2="400" y2="40" stroke="#e2e8f0" stroke-dasharray="3"/>
+
+                <!-- 2020 Data -->
+                <text x="120" y="180" font-size="12" text-anchor="middle" font-weight="bold" fill="#475569">2020</text>
+                <rect x="95" y="40" width="20" height="120" fill="#94a3b8"/> <!-- Gas: 40k -->
+                <rect x="125" y="145" width="20" height="15" fill="#22c55e"/> <!-- EV: 5k -->
+
+                <!-- 2022 Data -->
+                <text x="225" y="180" font-size="12" text-anchor="middle" font-weight="bold" fill="#475569">2022</text>
+                <rect x="200" y="70" width="20" height="90" fill="#94a3b8"/> <!-- Gas: 30k -->
+                <rect x="230" y="115" width="20" height="45" fill="#22c55e"/> <!-- EV: 15k -->
+
+                <!-- 2024 Data -->
+                <text x="330" y="180" font-size="12" text-anchor="middle" font-weight="bold" fill="#475569">2024</text>
+                <rect x="305" y="100" width="20" height="60" fill="#94a3b8"/> <!-- Gas: 20k -->
+                <rect x="335" y="55" width="20" height="105" fill="#22c55e"/> <!-- EV: 35k -->
+
+                <!-- Legend -->
+                <rect x="130" y="190" width="12" height="12" fill="#94a3b8" rx="2"/> <text x="150" y="200" font-size="11" fill="#334155">Gasoline Cars</text>
+                <rect x="250" y="190" width="12" height="12" fill="#22c55e" rx="2"/> <text x="270" y="200" font-size="11" fill="#334155">Electric Vehicles (EVs)</text>
+              </svg>
+            </div>
+          </div>
+
+          <p class="passage-text">
+            Figure 1 illustrates the success of these policies. In 2020, gasoline cars dominated the market with 40,000 units sold, compared to a mere 5,000 EVs. By 2024, the trend had completely flipped. EV sales soared to 35,000 units, significantly surpassing the 20,000 gasoline cars sold that same year.
+          </p>
+          <p class="passage-text">
+            Despite this rapid growth, EV owners still face challenges. A recent survey of 1,000 EV drivers in Cityville asked about their primary concern regarding their vehicles. The majority (55%) cited "Lack of Public Charging Stations" as their biggest issue, noting that finding a charger in downtown areas is often difficult. "Battery Life in Cold Weather" was the second highest concern at 25%, followed by "High Initial Purchase Price" at 15%, and "Maintenance Costs" at 5%. The city council has announced plans to double the number of public charging stations by the end of next year to address these concerns.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-1">
+            <p class="font-bold mb-4 text-lg">問1 According to Figure 1, what was the difference in sales between EV and gasoline cars in 2024?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① EVs sold 5,000 more units than gasoline cars.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② EVs sold 15,000 more units than gasoline cars.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ Gasoline cars sold 10,000 more units than EVs.</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ Gasoline cars sold 35,000 more units than EVs.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-2">
+            <p class="font-bold mb-4 text-lg">問2 Based on the text, what happened in 2021 that affected the car market?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① The city council banned all gasoline cars from downtown areas.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② The local government provided incentives to buy electric vehicles.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ A severe winter caused many EV batteries to fail unexpectedly.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ The price of gasoline became too expensive for most residents.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q4-3">
+            <p class="font-bold mb-4 text-lg">問3 If you were to create a pie chart showing the primary concerns of EV owners based on the survey, which slice would be the LARGEST?</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① High Initial Purchase Price</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② Maintenance Costs</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ Battery Life in Cold Weather</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q4-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ Lack of Public Charging Stations</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(4)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab5" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第5問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 20)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">Your English teacher asked you to read this story and complete a worksheet.</p>
+          
+          <h3 class="text-3xl font-bold text-center mb-6 mt-4 text-slate-800">The Silent Chef</h3>
+          
+          <p class="passage-text">
+            For decades, "La Petite Rose" was the most celebrated restaurant in town. Its owner and head chef, Monsieur Claude, was famous not only for his extraordinary French cuisine but also for his strict, uncompromising silence in the kitchen. He never shouted, never praised, and rarely gave instructions. He believed that true culinary art could only be learned through keen observation and silent repetition. 
+          </p>
+          <p class="passage-text">
+            When a young, ambitious cook named Leo joined the kitchen staff, he was determined to impress Claude. Leo had graduated top of his class at a modern culinary academy. He was full of theoretical knowledge, complex techniques, and an eagerness to talk about them. On his first day, Leo enthusiastically explained a molecular gastronomy technique he wanted to apply to the soup. Claude simply pointed a stern finger at a massive pile of onions. "Chop," was all he said.
+          </p>
+          <p class="passage-text">
+            For three months, Leo did nothing but chop vegetables, stir basic sauces, and clean the heavy copper pots. Frustration began to build inside him. He felt his talents were being entirely wasted. One evening, after the restaurant closed, Leo finally confronted the old chef. "Monsieur," Leo said, his voice trembling with a mix of anger and respect, "I came here to cook, to create! Anyone can chop an onion. When will you actually teach me something?"
+          </p>
+          <p class="passage-text">
+            Claude looked at Leo for a long moment, wiped his hands on his apron, and gestured for Leo to follow him to the stove. He handed Leo a simple pan, a knob of butter, and two eggs. "Make an omelet," Claude instructed quietly.
+          </p>
+          <p class="passage-text">
+            Confidently, Leo cracked the eggs, whipped them vigorously, and tossed them into the hot pan, flipping them with the dramatic flair he had practiced at the academy. He presented the folded eggs on a plate. Claude tasted a small piece. Without a word, he scraped the rest into the garbage bin. He then took two eggs himself. 
+          </p>
+          <p class="passage-text">
+            Leo watched as Claude moved with slow, deliberate grace. He melted the butter gently until it foamed just right. He poured the eggs, stirring them constantly with a fork, managing the heat with subtle movements of the pan off and on the burner. The resulting omelet was pale yellow, smooth, and incredibly creamy inside. Claude handed a fork to Leo.
+          </p>
+          <p class="passage-text">
+            As Leo tasted it, a profound realization hit him. The texture and flavor were miles beyond his own attempt. It wasn't about flashy techniques or complex theories; it was about absolute mastery of the fundamentals, an intimate understanding of the ingredients, and a deep respect for the process. 
+          </p>
+          <p class="passage-text">
+            "Before you run, you must learn how to stand," Claude finally spoke, his voice gentle. "Your hands must know the ingredients before your mind tries to change them." From that night on, Leo's attitude transformed completely. He stopped complaining about the onions. He watched Claude's every movement with intense focus, learning the silent language of the kitchen. Years later, when Claude finally retired, it was Leo who took over "La Petite Rose," honoring the legacy of the silent chef.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          
+          <!-- ワークシートデザイン -->
+          <div class="bg-yellow-50 p-6 rounded-2xl border border-yellow-300 shadow-inner handwriting text-slate-800">
+            <h4 class="text-2xl font-bold border-b border-slate-400 pb-2 mb-4 text-center">Reading Worksheet</h4>
+            
+            <p class="font-bold text-lg mb-3">Chronological Events:</p>
+            <div class="flex flex-col gap-2 mb-6 ml-4">
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">1. Leo joins the restaurant, eager to show off his modern culinary knowledge.</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">2. Claude assigns Leo to do basic, repetitive tasks for months.</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border-2 border-dashed border-blue-400 bg-blue-50 p-3 rounded shadow-sm font-bold text-blue-800 text-center text-lg">【 30 】</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border-2 border-dashed border-blue-400 bg-blue-50 p-3 rounded shadow-sm font-bold text-blue-800 text-center text-lg">【 31 】</div>
+              <div class="text-center text-slate-500 font-bold">↓</div>
+              <div class="border border-slate-400 bg-white p-3 rounded shadow-sm text-sm">5. Leo changes his attitude and eventually succeeds Claude as head chef.</div>
+            </div>
+
+            <h4 class="font-bold text-lg mb-2">Character Analysis & Theme</h4>
+            <ul class="list-disc pl-6 mb-4 space-y-3">
+              <li><strong>Leo's Mistake:</strong> When making the omelet, Leo failed because he <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 32 】</span>.</li>
+              <li><strong>Claude's Philosophy:</strong> Claude's statement "Before you run, you must learn how to stand" implies that <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 33 】</span>.</li>
+              <li><strong>The Moral:</strong> The overarching theme of this story is that <span class="font-bold text-red-600 bg-white px-2 border border-slate-300 shadow-sm">【 34 】</span>.</li>
+            </ul>
+          </div>
+
+          <!-- Questions -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-1">
+            <p class="font-bold mb-4 text-lg">問1 Choose the correct combination of events for [ 30 ] and [ 31 ] to complete the outline.</p>
+            <ul class="list-none mb-4 text-sm font-sans space-y-2 border p-3 rounded bg-slate-50">
+              <li><span class="font-bold mr-2">A.</span> Claude demonstrates how to properly cook a simple omelet.</li>
+              <li><span class="font-bold mr-2">B.</span> Leo quits his job and returns to the culinary academy.</li>
+              <li><span class="font-bold mr-2">C.</span> Leo complains to Claude about not being taught how to create dishes.</li>
+              <li><span class="font-bold mr-2">D.</span> Claude promotes Leo to be the sous-chef immediately.</li>
+            </ul>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① [30] = C, [31] = A</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② [30] = A, [31] = C</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ [30] = C, [31] = D</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-1" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ [30] = D, [31] = A</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-2">
+            <p class="font-bold mb-4 text-lg">問2 Choose the best option for [ 32 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① used ingredients that were completely rotten</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② focused on flashy techniques rather than fundamental mastery</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ refused to use the butter that Claude had provided</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-2" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ forgot the theoretical knowledge he learned at the academy</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-3">
+            <p class="font-bold mb-4 text-lg">問3 Choose the best option for [ 33 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① mastering the basics is essential before attempting complex creations</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② chefs must be physically strong enough to stand all day</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ working in a kitchen is a race against time and other chefs</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-3" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ young cooks should never speak to the head chef</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q5-4">
+            <p class="font-bold mb-4 text-lg">問4 Choose the best option for [ 34 ].</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① modern culinary schools are completely useless for real chefs</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② true expertise is built on patience, observation, and respect for basics</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ French cuisine is the only type of food worth mastering</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q5-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ you should always complain to your boss if you are unhappy</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(5)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab6" class="tab-content hidden">
+      <div class="flex flex-col lg:flex-row gap-8">
+        <div class="flex-1 lg:w-1/2 bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+          <div class="flex justify-between items-end border-b-2 border-slate-800 pb-2 mb-6">
+            <h2 class="text-2xl font-bold">第6問</h2>
+            <span class="font-sans text-slate-500 font-bold">(配点 24)</span>
+          </div>
+          <p class="mb-4 text-sm text-gray-500 font-sans italic bg-slate-100 p-3 rounded">You are preparing a presentation for a science class based on the following article.</p>
+          
+          <h3 class="text-3xl font-bold text-center mb-6 mt-4 text-slate-800">The Power of Music on the Brain</h3>
+
+          <p class="passage-text">
+            Have you ever noticed how listening to an upbeat pop song can instantly lift your mood, or how a slow classical melody can help you relax after a stressful day? Music is a universal human experience, found in every culture throughout history. But what exactly happens in our brains when we listen to music? Recent advancements in neuroscience have revealed that music engages the brain more comprehensively than almost any other stimulus.
+          </p>
+          <p class="passage-text">
+            When sound waves enter our ears, they are converted into electrical signals that travel to the auditory cortex, the part of the brain responsible for processing sound. However, the journey of music doesn't stop there. Brain imaging studies have shown that listening to music simultaneously activates multiple areas across the entire brain. It stimulates regions involved in emotion, memory, motor control, and even language processing. This widespread activation is why a familiar song can trigger vivid memories from childhood or make us tap our feet involuntarily.
+          </p>
+          <p class="passage-text">
+            One of the most fascinating effects of music is its ability to influence our emotions by regulating brain chemicals. Listening to music we enjoy triggers the release of dopamine, a neurotransmitter associated with pleasure and reward. This is the same chemical released when we eat delicious food. Furthermore, slow, calming music has been proven to decrease the production of cortisol, a hormone linked to stress, while simultaneously lowering heart rate and blood pressure. This makes music therapy an effective tool in medical settings for reducing anxiety in patients before surgery.
+          </p>
+          <p class="passage-text">
+            Beyond emotional regulation, actively playing a musical instrument provides even greater cognitive benefits. While listening to music is like a "full-body workout" for the brain, playing an instrument is equivalent to a high-intensity training session. Musicians must process visual information (reading notes), auditory feedback (hearing the sound), and motor skills (moving fingers) all at once. Over time, this intense coordination strengthens the corpus callosum, the bridge that connects the left and right hemispheres of the brain, allowing messages to cross more quickly and efficiently.
+          </p>
+          <p class="passage-text">
+            The implications of this research are significant for education and aging. Studies suggest that children who receive musical training tend to develop better reading skills, enhanced memory, and stronger executive functions, such as problem-solving. For older adults, engaging with music can help protect against cognitive decline and memory loss, maintaining brain health well into old age. Ultimately, music is not just entertainment; it is a powerful tool for shaping and protecting our minds.
+          </p>
+        </div>
+
+        <div class="flex-1 lg:w-1/2 space-y-6">
+          
+          <!-- プレゼンテーションスライド -->
+          <div class="bg-slate-200 p-6 rounded-2xl border border-slate-300 shadow-inner">
+            <h4 class="font-bold text-center mb-6 text-xl text-slate-800">Presentation Slides Draft</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-sans text-sm">
+              <!-- Slide 1 -->
+              <div class="slide-box aspect-video flex flex-col justify-center items-center relative bg-indigo-900 text-white">
+                <div class="absolute bottom-2 right-3 text-xs text-indigo-300">1</div>
+                <h5 class="font-bold text-xl text-center mb-2">The Power of Music<br>on the Brain</h5>
+              </div>
+              
+              <!-- Slide 2 -->
+              <div class="slide-box aspect-video relative flex flex-col">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">2</div>
+                <div class="slide-title">How the Brain Reacts</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Music doesn't just affect the auditory cortex.</li>
+                  <li>It activates multiple areas including emotion, motor control, and memory.</li>
+                  <li class="font-bold text-red-600 bg-red-50 px-1 border border-red-200 rounded">Result: 【 39 】</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 3 -->
+              <div class="slide-box aspect-video relative flex flex-col">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">3</div>
+                <div class="slide-title">Chemical Changes</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Enjoyable music releases dopamine (pleasure).</li>
+                  <li>Calming music decreases <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 border border-red-200 rounded mx-1">【 40 】</span>, reducing stress.</li>
+                  <li>Useful in medical settings (Music Therapy).</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 4 -->
+              <div class="slide-box aspect-video relative flex flex-col">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">4</div>
+                <div class="slide-title">Listening vs. Playing</div>
+                <ul class="list-disc pl-5 mt-1 space-y-2 text-slate-700">
+                  <li>Listening = "Full-body workout"</li>
+                  <li>Playing an instrument = "High-intensity training"</li>
+                  <li>Playing strengthens the <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 border border-red-200 rounded mx-1">【 41 】</span> connecting the brain's hemispheres.</li>
+                </ul>
+              </div>
+              
+              <!-- Slide 5 -->
+              <div class="slide-box md:col-span-2 aspect-[3/1] relative flex flex-col justify-center items-center">
+                <div class="absolute bottom-2 right-3 text-xs text-gray-400">5</div>
+                <div class="slide-title w-full text-center">Conclusion</div>
+                <p class="text-center text-slate-700 mt-2">Music offers lifelong benefits, proving it is <br><span class="font-bold text-red-600 bg-red-50 px-3 py-1 border border-red-200 rounded inline-block mt-2 text-base">【 42 】</span>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Questions -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-1">
+            <p class="font-bold mb-4 text-lg">問1 Choose the best option for [ 39 ] on Slide 2.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① It makes people forget their old childhood memories.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② It can trigger strong memories and physical reactions like tapping feet.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ It stops electrical signals from traveling to the auditory cortex.</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-1" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ It causes the brain to focus only on language processing.</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-2">
+            <p class="font-bold mb-4 text-lg">問2 Choose the best option for [ 40 ] on Slide 3.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① dopamine</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② blood pressure</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ cortisol</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-2" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ sound waves</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-3">
+            <p class="font-bold mb-4 text-lg">問3 Choose the best option for [ 41 ] on Slide 4.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="1" class="mr-3 w-5 h-5 text-blue-600"><span>① corpus callosum</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="2" class="mr-3 w-5 h-5 text-blue-600"><span>② auditory cortex</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="3" class="mr-3 w-5 h-5 text-blue-600"><span>③ motor skills</span></label>
+              <label class="flex items-center p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-3" value="4" class="mr-3 w-5 h-5 text-blue-600"><span>④ visual information</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 question-block" data-qid="q6-4">
+            <p class="font-bold mb-4 text-lg">問4 Choose the best option for [ 42 ] on Slide 5.</p>
+            <div class="space-y-3 font-sans text-md">
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="1" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>① only useful for children learning how to read</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="2" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>② just a form of entertainment with no real scientific value</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="3" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>③ a powerful tool for shaping and protecting our minds</span></label>
+              <label class="flex items-start p-3 border rounded-lg hover:bg-blue-50 cursor-pointer transition-colors"><input type="radio" name="q6-4" value="4" class="mt-1 mr-3 w-5 h-5 text-blue-600"><span>④ a high-intensity workout that is too stressful for older adults</span></label>
+            </div>
+            <div class="explanation hidden font-sans"></div>
+          </div>
+
+          <div class="pt-6 flex flex-col items-center">
+            <button onclick="gradeSection(6)" class="grade-btn bg-slate-800 hover:bg-slate-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg w-full md:w-auto">採点する</button>
+            <div class="result-display hidden text-center mt-4 bg-white px-10 py-4 rounded-full shadow border border-gray-200 w-full md:w-auto"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab7" class="tab-content hidden">
+      <div class="max-w-3xl mx-auto bg-white p-6 md:p-10 rounded-2xl shadow-sm border border-gray-200">
+        <h2 class="text-3xl font-bold border-b-2 border-slate-800 pb-3 mb-8 text-center text-slate-800">総合結果 (成績表)</h2>
+        
+        <div class="text-center mb-10">
+          <p id="completion-message" class="text-gray-500 font-bold mb-6 text-lg">各大問を解いて「採点する」ボタンを押すと、ここに結果が反映されます。</p>
+          <div class="inline-flex bg-blue-50 border-4 border-blue-200 rounded-full w-56 h-56 items-center justify-center flex-col shadow-inner mx-auto">
+            <span class="text-slate-600 font-bold mb-2 text-lg">合計得点</span>
+            <div>
+              <span id="total-score-display" class="text-7xl font-black text-blue-600">0</span>
+              <span class="text-2xl font-bold text-gray-400">/ 100</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="report-breakdown" class="bg-slate-100 p-6 md:p-8 rounded-xl border border-slate-200 space-y-4">
+          <!-- Breakdown injected here -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // 正答データ
+    const answers = {
+      'q1-1': 4, 'q1-2': 3,
+      'q2-1': 3, 'q2-2': 2, 'q2-3': 3,
+      'q3-1': 1, 'q3-2': 3, 'q3-3': 4,
+      'q4-1': 2, 'q4-2': 2, 'q4-3': 4,
+      'q5-1': 1, 'q5-2': 2, 'q5-3': 1, 'q5-4': 2,
+      'q6-1': 2, 'q6-2': 3, 'q6-3': 1, 'q6-4': 3
+    };
+
+    // 解説データ
+    const explanations = {
+      'q1-1': '案内文の「Note: If you wish to practice a language not listed... please email the coordinator at least two days in advance」より、ドイツ語（記載されていない言語）を練習したい場合は事前に連絡する必要があります。',
+      'q1-2': '「Spend the first hour speaking in English」とあり、最初の1時間は英語で話す時間が設けられています。参加費は無料です。',
+      'q2-1': '「Block distracting apps (like social media)」はPro Version（有料版）のみの機能として記載されています。',
+      'q2-2': 'StudyQueen_Bは「It\'s definitely worth the monthly fee（月額料金を払う価値は絶対にある）」と述べており、価格に見合う価値があると感じています。',
+      'q2-3': 'StudyQueen_Bは「upgraded to the Pro version」、Chris_Tは「bought the Pro version」と述べており、2人とも現在有料版（Pro版）を利用しているユーザーです。',
+      'q3-1': '屋根の下で時計を見る(A) → 女性から黄色い傘を受け取る(B) → 面接に間に合う(C) → 後日、傘を返すために待つ(D) の順序です。',
+      'q3-2': '第2・3段落で、女性が「I live just around the corner... you look like you\'re in a hurry（すぐ近くに住んでいるし、あなたは急いでいるみたいだから）」と述べています。',
+      'q3-3': '最終段落の「look for someone who might need it, hoping to pass on the kindness（それを必要としている人を探し、親切を次に渡したい）」から、他者を助けるために持ち歩いていることが分かります。',
+      'q4-1': '2024年のグラフを見ると、EVが35,000台、ガソリン車が20,000台売れており、その差は15,000台です。',
+      'q4-2': '第1段落で「the local government introduced several incentives in 2021 to encourage residents to purchase Electric Vehicles（EV購入を促すため、市が2021年に複数のインセンティブを導入した）」とあります。',
+      'q4-3': '第2段落で「The majority (55%) cited "Lack of Public Charging Stations" as their biggest issue（過半数の55%が公共充電ステーションの不足を最大の問題とした）」とあり、これが円グラフで最大の割合になります。',
+      'q5-1': '第3段落で、LeoはClaudeに自分が創造できないことの不満をぶつけました（C）。その後、第6段落でClaudeがお手本としてオムレツを作って見せました（A）。したがって [X]=C, [Y]=A となります。',
+      'q5-2': 'Leoは基礎を疎かにし、料理学校で学んだ「dramatic flair（派手なパフォーマンス）」や技術を見せつけることに集中してしまったため、味や食感が劣っていました。',
+      'q5-3': '「Before you run, you must learn how to stand（走る前に、立ち方を学ばねばならない）」は、複雑な技術（走ること）の前に、基礎（立つこと）を完全にマスターすべきだという教訓の比喩です。',
+      'q5-4': 'この物語は、派手な技術ではなく、忍耐、観察、そして基礎への敬意こそが真の熟練（true expertise）を生み出すということを教えています。',
+      'q6-1': '第2段落で、音楽は複数の領域を同時に活性化させ、その広範囲の活性化が「trigger vivid memories from childhood or make us tap our feet involuntarily（鮮明な記憶を呼び起こしたり、無意識に足でリズムを取らせたりする）」とあります。',
+      'q6-2': '第3段落に「decrease the production of cortisol, a hormone linked to stress（ストレスに関連するホルモンであるコルチゾールの生成を減少させる）」とあります。',
+      'q6-3': '第4段落で、楽器の演奏は「strengthens the corpus callosum, the bridge that connects the left and right hemispheres（左右の半球を繋ぐ橋である脳梁を強化する）」と記載されています。',
+      'q6-4': '最終段落の最後の文「music is not just entertainment; it is a powerful tool for shaping and protecting our minds（音楽は単なる娯楽ではなく、私たちの心を形成し保護する強力なツールである）」が全体の結論です。'
+    };
+
+    // 100点満点になるように各問題の配点を設定
+    const pointsMap = {
+      'q1-1': 5, 'q1-2': 5, // 第1問: 計10点
+      'q2-1': 5, 'q2-2': 5, 'q2-3': 5, // 第2問: 計15点
+      'q3-1': 5, 'q3-2': 5, 'q3-3': 5, // 第3問: 計15点
+      'q4-1': 5, 'q4-2': 5, 'q4-3': 6, // 第4問: 計16点
+      'q5-1': 5, 'q5-2': 5, 'q5-3': 5, 'q5-4': 5, // 第5問: 計20点
+      'q6-1': 6, 'q6-2': 6, 'q6-3': 6, 'q6-4': 6  // 第6問: 計24点
+    };
+
+    const sectionMaxScores = { 1: 10, 2: 15, 3: 15, 4: 16, 5: 20, 6: 24 };
+    let sectionEarnedScores = { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null };
+
+    // 初期状態の成績表を描画
+    window.onload = updateReportCard;
+
+    function switchTab(tabNum) {
+      for (let i = 1; i <= 7; i++) {
+        document.getElementById('tab' + i).classList.add('hidden');
+        const navBtn = document.getElementById('nav' + i);
+        navBtn.classList.remove('bg-blue-600', 'bg-emerald-700', 'text-white', 'text-emerald-100', 'shadow-sm');
+        
+        if(i === 7) {
+            navBtn.classList.add('bg-slate-700', 'text-slate-300', 'hover:bg-slate-600');
+        } else {
+            navBtn.classList.add('bg-slate-700', 'text-slate-300', 'hover:bg-slate-600');
+        }
+      }
+      
+      const targetTab = document.getElementById('tab' + tabNum);
+      targetTab.classList.remove('hidden');
+      targetTab.classList.add('fade-in');
+      
+      const targetNav = document.getElementById('nav' + tabNum);
+      targetNav.classList.remove('bg-slate-700', 'text-slate-300', 'hover:bg-slate-600');
+      
+      if(tabNum === 7) {
+          targetNav.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
+      } else {
+          targetNav.classList.add('bg-blue-600', 'text-white', 'shadow-sm');
+      }
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function gradeSection(tabNum) {
+      const section = document.getElementById('tab' + tabNum);
+      const questions = section.querySelectorAll('.question-block');
+      
+      let allAnswered = true;
+      questions.forEach(q => {
+        if (!q.querySelector('input:checked')) allAnswered = false;
+      });
+      
+      if (!allAnswered) {
+        alert('すべての問題に回答してください。');
+        return;
+      }
+      
+      let correctCount = 0;
+      let earnedPoints = 0;
+
+      questions.forEach(qBlock => {
+        const qId = qBlock.getAttribute('data-qid');
+        const checked = qBlock.querySelector('input:checked');
+        const val = parseInt(checked.value);
+        const correct = answers[qId];
+        const pointValue = pointsMap[qId];
+        
+        qBlock.querySelectorAll('input').forEach(input => {
+          input.disabled = true;
+          input.parentElement.classList.remove('hover:bg-blue-50', 'cursor-pointer');
+          input.parentElement.classList.add('cursor-default');
+        });
+        
+        const expDiv = qBlock.querySelector('.explanation');
+        expDiv.classList.remove('hidden');
+        
+        if (val === correct) {
+          correctCount++;
+          earnedPoints += pointValue;
+          checked.parentElement.classList.add('bg-green-50', 'border-green-400');
+          expDiv.innerHTML = `<span class="font-bold text-green-700 text-lg">✓ 正解！ (+${pointValue}点)</span><p class="mt-2 text-slate-700 leading-relaxed">${explanations[qId]}</p>`;
+          expDiv.className = "explanation mt-4 p-4 rounded-lg text-sm bg-green-50 border border-green-300 shadow-inner";
+        } else {
+          checked.parentElement.classList.add('bg-red-50', 'border-red-400');
+          qBlock.querySelector(`input[value="${correct}"]`).parentElement.classList.add('bg-blue-50', 'border-blue-400');
+          expDiv.innerHTML = `<span class="font-bold text-red-700 text-lg">✗ 不正解 (正解は ${correct})</span><p class="mt-2 text-slate-700 leading-relaxed">${explanations[qId]}</p>`;
+          expDiv.className = "explanation mt-4 p-4 rounded-lg text-sm bg-red-50 border border-red-300 shadow-inner";
+        }
+      });
+      
+      // セクションの点数を保存
+      sectionEarnedScores[tabNum] = earnedPoints;
+      
+      // 結果表示を更新
+      section.querySelector('.grade-btn').classList.add('hidden');
+      const resultDisplay = section.querySelector('.result-display');
+      resultDisplay.innerHTML = `正答数: ${correctCount} / ${questions.length} <br><span class="text-xl mt-2 inline-block">得点: <span class="text-blue-600 text-3xl font-black">${earnedPoints}</span> / ${sectionMaxScores[tabNum]} 点</span>`;
+      resultDisplay.classList.remove('hidden');
+      resultDisplay.classList.add('fade-in');
+
+      // 成績表を更新
+      updateReportCard();
+    }
+
+    function updateReportCard() {
+      let totalEarned = 0;
+      let totalAttemptedMax = 0;
+      let isAllCompleted = true;
+      let html = '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
+      
+      for(let i = 1; i <= 6; i++) {
+        if(sectionEarnedScores[i] !== null) {
+          html += `
+            <div class="flex justify-between items-center bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+              <span class="font-bold text-slate-700 text-lg">第${i}問</span>
+              <span class="text-2xl font-black text-blue-600">${sectionEarnedScores[i]} <span class="text-sm font-bold text-gray-400">/ ${sectionMaxScores[i]} 点</span></span>
+            </div>`;
+          totalEarned += sectionEarnedScores[i];
+          totalAttemptedMax += sectionMaxScores[i];
+        } else {
+          isAllCompleted = false;
+          html += `
+            <div class="flex justify-between items-center bg-slate-50 p-4 rounded-xl border border-dashed border-slate-300">
+              <span class="font-bold text-gray-400 text-lg">第${i}問</span>
+              <span class="text-sm font-bold text-gray-400 py-1 px-3 bg-slate-200 rounded-full">未採点</span>
+            </div>`;
+        }
+      }
+      html += '</div>';
+      
+      document.getElementById('report-breakdown').innerHTML = html;
+      document.getElementById('total-score-display').innerText = totalEarned;
+      
+      const msgElem = document.getElementById('completion-message');
+      if(isAllCompleted) {
+        msgElem.innerText = "すべての問題の採点が完了しました！お疲れ様でした。";
+        msgElem.className = "text-green-600 font-bold mb-6 text-xl";
+      } else {
+        msgElem.innerText = "まだ解いていない、または採点していない大問があります。";
+        msgElem.className = "text-amber-600 font-bold mb-6 text-lg";
+      }
+    }
+  </script>
+</body>
+</html>
